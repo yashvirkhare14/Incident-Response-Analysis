@@ -1,6 +1,6 @@
 # 🚨 Incident Response Analysis
 
-A simple SQL case study using MySQL
+A SQL-based case study using MySQL to track cybersecurity incidents, their severity and their resolution status.
 
 ## 📌 Project Overview
   - This project studies cybersecurity incidents on a company's laptops, desktops, mobiles and server.
@@ -25,8 +25,9 @@ A simple SQL case study using MySQL
   - Tables: employees, devices, incidents
   - Records: 12 employees, 13 devices, 14 incidents
   - Relationship: One employee can own many devices, and one device can have many incidents.
+  - Schema :
 
-<img width="700" height="232" alt="image" src="https://github.com/user-attachments/assets/5e478ba9-ed03-4e74-8c22-6ac6ef1a322b" />
+       <img width="700" height="232" alt="image" src="https://github.com/user-attachments/assets/5e478ba9-ed03-4e74-8c22-6ac6ef1a322b" />
 
 ## 🔍 Project Workflow
 ### 1️⃣ Database Design
@@ -71,13 +72,6 @@ The full SQL code is in case_study_2.sql
 <img width="237" height="175" alt="image" src="https://github.com/user-attachments/assets/13d9426f-e1ca-49be-8535-1c2337c86312" />
 
 
-## 📊 Key Insights
-  1. 12 of the 14 incidents are resolved and 2 are still open.
-  2. Phishing is the most common type, with 5 incidents.
-  3. 8 incidents are High or Critical.
-  4. 5 devices had more than one incident.
-  5. 4 employees never had an incident.
-
 ## 📂 Project Structure
 ``` text
 Incident-Response-Analysis/
@@ -86,7 +80,37 @@ Incident-Response-Analysis/
 └── README.md
 ```
 
+## 📊 Key Insights
+  1. 12 of the 14 incidents are resolved and 2 are still open.
+  2. Phishing is the most common type, with 5 incidents.
+  3. 8 incidents are High or Critical.
+  4. 5 devices had more than one incident.
+  5. 4 employees never had an incident.
 
-## ✅ Final Conclusion
+## 📚 Learning Outcomes
+
+Through this case study, I gained practical experience in:
+
+  -  Designing relational database schemas.
+  -  Creating tables with primary and foreign key constraints.
+  -  Performing database operations using DDL and DML commands.
+  -  Writing SQL queries using joins and aggregate functions.
+  -  Working with subqueries, NOT EXISTS and HAVING.
+
+## 🔮 Future Scope
+
+The case study can be extended with additional functionality, such as:
+
+  -  Real-time incident reporting.
+  -  Automatic alerts for Critical incidents.
+  -  Response time analysis for resolved incidents.
+  -  A dashboard for monthly incident reports.
+
+
+## ✅ Conclusion
 
 This project used SQL to study incident response data. The team should first close the Critical data leak, check the repeat devices and give staff phishing awareness training.
+
+## 👨‍💻 Author
+
+**Yash Virkhare**
