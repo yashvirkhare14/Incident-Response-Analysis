@@ -1,2 +1,76 @@
-# Incident-Response-Analysis
-SQL case study in MySQL that analyzes cybersecurity incidents to identify unresolved, high-severity and repeat issues across employees and devices.
+# 🚨 Incident Response Analysis
+
+A simple SQL case study using MySQL
+
+## 📌 Project Overview
+  - This project studies cybersecurity incidents on a company's laptops, desktops, mobiles and server.
+  - It shows which incidents are still open, which are serious, who is affected and where problems repeat.
+## 🎯 Project Objectives
+  - Record each incident with its type, severity, reported time and resolved time.
+  - List unresolved, High and Critical incidents.
+  - Link incidents to employees and departments.
+  - Summarise incidents by type and month.
+  - Find repeat devices and employees with no incidents.
+## 🛠️ Skills & Tools Used
+  - SQL (MySQL)
+  - DDL and DML Commands
+  - Joins
+  - GROUP BY and HAVING
+  - Subqueries, NOT EXISTS and LIMIT
+## 📂 Dataset Information
+  - Database Name: traking_inci
+  - Tables: employees, devices, incidents
+  - Records: 12 employees, 13 devices, 14 incidents
+  - Relationship: One employee can own many devices, and one device can have many incidents.
+## 🔍 Project Workflow
+### 1️⃣ Database Design
+  - Planned three tables: employees, devices and incidents.
+  - Connected the tables using primary keys and foreign keys.
+### 2️⃣ Database and Table Creation
+  - Created the database and its tables using CREATE.
+  - Used ALTER to change a column and DROP to remove a temporary table.
+### 3️⃣ Data Insertion and Manipulation
+   - Added employee, device and incident records using INSERT.
+  - Practised UPDATE and DELETE on a test incident.
+### 4️⃣ Data Analysis
+   - Filtered open and serious incidents using WHERE.
+  - Combined tables using JOIN.
+  - Counted records using GROUP BY and HAVING.
+  - Used subqueries, NOT EXISTS and LIMIT.
+### 5️⃣ Results and Insights
+   - Reviewed the query outputs. 
+   - Summarised the main security risks.
+
+## 🖼️ Output
+  1. Unresolved Incidents
+
+<img width="688" height="88" alt="image" src="https://github.com/user-attachments/assets/1b3711c7-280e-4548-abb3-ed6a8f71b5f3" />
+
+
+  2. Incidents by Type
+
+<img width="236" height="175" alt="image" src="https://github.com/user-attachments/assets/3bac506c-d36d-49f2-9c8e-e2fd4e9c7d6c" />
+
+
+
+  3. High and Critical Incidents
+
+<img width="627" height="262" alt="image" src="https://github.com/user-attachments/assets/7a92f22d-9fa6-4bc0-ad1a-6e0d02ab9f3f" />
+
+
+  4. Devices with Repeat Incidents
+
+<img width="237" height="175" alt="image" src="https://github.com/user-attachments/assets/13d9426f-e1ca-49be-8535-1c2337c86312" />
+
+
+## 📊 Key Insights
+  1. 12 of the 14 incidents are resolved and 2 are still open.
+  2. Phishing is the most common type, with 5 incidents.
+  3. 8 incidents are High or Critical.
+  4. 5 devices had more than one incident.
+  5. 4 employees never had an incident.
+
+
+## ✅ Final Conclusion
+
+This project used SQL to study incident response data. The team should first close the Critical data leak, check the repeat devices and give staff phishing awareness training.
